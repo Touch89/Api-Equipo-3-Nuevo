@@ -1,0 +1,188 @@
+{
+  "products": {
+    "7": {
+      "odoo_id": 7,
+      "prestashop_id": 26,
+      "reference": "MON-24-001",
+      "name": "Monitor LED 24",
+      "last_action": "updated",
+      "last_sync_at": "2026-03-03T07:53:58.475954+00:00"
+    },
+    "8": {
+      "odoo_id": 8,
+      "prestashop_id": 27,
+      "reference": "LAP-14-001",
+      "name": "Laptop Pro 14",
+      "last_action": "created",
+      "last_sync_at": "2026-03-03T07:53:25.225548+00:00"
+    },
+    "9": {
+      "odoo_id": 9,
+      "prestashop_id": 28,
+      "reference": "WEB-W10-001",
+      "name": "Webcam HD W10",
+      "last_action": "created",
+      "last_sync_at": "2026-03-03T07:53:25.374032+00:00"
+    },
+    "10": {
+      "odoo_id": 10,
+      "prestashop_id": 29,
+      "reference": "SKU-001",
+      "name": "Producto 1",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:57.163584+00:00"
+    },
+    "11": {
+      "odoo_id": 11,
+      "prestashop_id": 30,
+      "reference": "SKU-002",
+      "name": "Producto 2",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:57.372045+00:00"
+    },
+    "12": {
+      "odoo_id": 12,
+      "prestashop_id": 31,
+      "reference": "SKU-003",
+      "name": "Producto 3",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:57.511745+00:00"
+    },
+    "13": {
+      "odoo_id": 13,
+      "prestashop_id": 32,
+      "reference": "SKU-004",
+      "name": "Producto 4",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:57.674663+00:00"
+    },
+    "14": {
+      "odoo_id": 14,
+      "prestashop_id": 33,
+      "reference": "SKU-005",
+      "name": "Producto 5",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:57.864625+00:00"
+    },
+    "15": {
+      "odoo_id": 15,
+      "prestashop_id": 34,
+      "reference": "SKU-006",
+      "name": "Producto 6",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:58.010240+00:00"
+    },
+    "16": {
+      "odoo_id": 16,
+      "prestashop_id": 35,
+      "reference": "SKU-007",
+      "name": "Producto 7",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:58.146951+00:00"
+    },
+    "17": {
+      "odoo_id": 17,
+      "prestashop_id": 36,
+      "reference": "SKU-008",
+      "name": "Producto 8",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:58.288863+00:00"
+    },
+    "18": {
+      "odoo_id": 18,
+      "prestashop_id": 37,
+      "reference": "SKU-009",
+      "name": "Producto 9",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:58.442572+00:00"
+    },
+    "19": {
+      "odoo_id": 19,
+      "prestashop_id": 38,
+      "reference": "SKU-010",
+      "name": "Producto 10",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:58.593566+00:00"
+    },
+    "20": {
+      "odoo_id": 20,
+      "prestashop_id": 39,
+      "reference": "SKU-011",
+      "name": "Producto 11",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:58.704760+00:00"
+    },
+    "21": {
+      "odoo_id": 21,
+      "prestashop_id": 40,
+      "reference": "SKU-012",
+      "name": "Producto 12",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:58.848413+00:00"
+    },
+    "22": {
+      "odoo_id": 22,
+      "prestashop_id": 41,
+      "reference": "SKU-013",
+      "name": "Producto 13",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:58.979882+00:00"
+    },
+    "23": {
+      "odoo_id": 23,
+      "prestashop_id": 42,
+      "reference": "SKU-014",
+      "name": "Producto 14",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:59.096169+00:00"
+    },
+    "24": {
+      "odoo_id": 24,
+      "prestashop_id": 43,
+      "reference": "SKU-015",
+      "name": "Producto 15",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:59.233322+00:00"
+    },
+    "25": {
+      "odoo_id": 25,
+      "prestashop_id": 44,
+      "reference": "SKU-016",
+      "name": "Producto 16",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:59.356029+00:00"
+    },
+    "26": {
+      "odoo_id": 26,
+      "prestashop_id": 45,
+      "reference": "SKU-017",
+      "name": "Producto 17",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:59.505278+00:00"
+    },
+    "27": {
+      "odoo_id": 27,
+      "prestashop_id": 46,
+      "reference": "SKU-018",
+      "name": "Producto 18",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:59.636539+00:00"
+    },
+    "28": {
+      "odoo_id": 28,
+      "prestashop_id": 47,
+      "reference": "SKU-019",
+      "name": "Producto 19",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:59.764759+00:00"
+    },
+    "29": {
+      "odoo_id": 29,
+      "prestashop_id": 48,
+      "reference": "SKU-020",
+      "name": "Producto 20",
+      "last_action": "created",
+      "last_sync_at": "2026-03-04T02:00:59.903977+00:00"
+    }
+  }
+}
